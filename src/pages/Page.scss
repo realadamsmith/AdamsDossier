@@ -1,5 +1,5 @@
 .siteShell { --accent: #c35c2b; animation: pageReveal .8s ease both; background: #f5f5f3; color: #0a0a0a; }
-.siteShell { --accent: #c35c2b; animation: pageReveal .8s ease both; background: #f5f5f3; color: #0a0a0a; overflow-x: hidden; }
+.siteShell { --accent: #c35c2b; animation: pageReveal .8s ease both; background: #f5f5f3; color: #0a0a0a; }
 .siteHeader { align-items: center; background: #050505; border-bottom: 1px solid #292929; color: #fff; display: flex; height: 76px; justify-content: space-between; padding: 0 4vw; }
 .wordmark { color: #fff; font-size: 18px; font-weight: 700; letter-spacing: .08em; text-decoration: none; }
 .wordmark span { color: #8c8c8c; }
@@ -25,12 +25,12 @@
 .heroBriefLine + .heroBriefLine { border-top: 1px solid #393939; padding-top: 18px; }
 .heroBriefMark { background: var(--accent); flex: 0 0 18px; height: 2px; margin-top: 9px; }
 .heroBrief p { color: #aaa; font-size: clamp(17px, 1.8vw, 26px); line-height: 1.12; margin: 0; }
-.heroImageFrame { animation: imageEnter 1s .35s cubic-bezier(.2, .8, .2, 1) both; margin-left: auto; padding: 0 0 28px 76px; position: relative; width: 65%; }
+.heroImageFrame { margin-left: auto; padding: 0 0 28px 76px; position: relative; width: 65%; overflow: visible; }
 .heroResume { color: #aaa; font-size: 12px; left: 75px; letter-spacing: .16em; position: absolute; text-decoration: none; text-transform: uppercase; top: -35px; transition: color .25s ease; z-index: 2; }
 .heroResume:hover { color: var(--accent); }
 .heroImageFrame::before { animation: lineDraw .9s .55s ease both; border-left: 1px solid #707070; content: ''; height: 180px; left: 31px; position: absolute; top: 3px; transform: rotate(43deg); transform-origin: top; }
 .heroImageFrame::after { border-bottom: 1px solid #888; bottom: 0; content: ''; left: 30px; position: absolute; right: 0; }
-.heroImageFrame img { aspect-ratio: 1 / 1; clip-path: polygon(19% 0, 100% 0, 100% 100%, 0 100%, 0 19%); display: block; object-fit: cover; object-position: center; width: 100%; }
+.heroImageFrame img { animation: imageEnterWithShift 1.5s .35s cubic-bezier(.2, .8, .2, 1) both; aspect-ratio: 1 / 1; clip-path: polygon(19% 0, 100% 0, 100% 100%, 0 100%, 0 19%); display: block; object-fit: cover; object-position: center; width: 100%; }
 .heroQuote { animation: fadeUp .8s .95s ease both; border-left: 2px solid var(--accent); color: #c7c7c7; font-size: clamp(13px, 1.15vw, 17px); line-height: 1.4; margin: 22px 0 0; max-width: 470px; padding-left: 17px; }
 .heroQuote { animation: fadeUp .8s .95s ease both; border: 1px solid #3a3a3a; border-left: 2px solid var(--accent); color: #e1e1e1; margin: 22px 0 0; max-width: 470px; padding: 16px 18px 18px; }
 .heroQuote::before { color: var(--accent); content: '“'; display: block; font-family: Georgia, serif; font-size: 42px; height: 24px; line-height: 1; }
@@ -201,6 +201,12 @@ h2 span { color: #8a8a8a; }
 @keyframes imageEnter {
   from { opacity: 0; transform: translate(28px, -18px) scale(.96); }
   to { opacity: 1; transform: translate(0, 0) scale(1); }
+}
+
+@keyframes imageEnterWithShift {
+  from { opacity: 0; transform: translate(-30px, -18px) scale(.96); }
+  20% { opacity: 1; transform: translate(0, 0) scale(1); }
+  to { opacity: 1; transform: translate(20px, 0) scale(1); }
 }
 
 @keyframes lineDraw {

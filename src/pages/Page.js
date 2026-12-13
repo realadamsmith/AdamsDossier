@@ -5,7 +5,7 @@ import CurioxField from "../Assets/CURIOX1.jpeg";
 import DiamondFoundry1 from "../Assets/DF1.jpg";
 import DiamondFoundry2 from "../Assets/DF2.JPG";
 import FalconMillennium from "../Assets/FalconMillennium.jpeg";
-import HeroImage from "../Assets/11111111.jpeg"
+import HeroImage from "../Assets/Adam3.png"
 import KICAD1 from "../Assets/KICAD1.png";
 import KICAD3 from "../Assets/KICAD3.jpeg";
 import Fusion360 from "../Assets/FUSION360.png";
@@ -128,7 +128,7 @@ const Page = () => {
             </article>
             <article className="workFeature">
               <img src={Curiox2} alt="Curiox laboratory installation" />
-              <div><span>Customer systems / 02</span><h3>Making the complex usable.</h3><p>Turning Curiox's technical equipment and processes into dependable customer experiences.</p></div>
+              <div><span>Customer systems / 02</span><h3>Robotic sample handling.</h3><p>Turning Curiox's technical equipment and processes into dependable customer experiences.</p></div>
             </article>
             <article className="workFeature">
               <img src={Curiox1} alt="Installing and testing Curiox equipment in a laboratory" />
